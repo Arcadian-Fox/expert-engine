@@ -5,7 +5,7 @@
 ## TODO: Upgrade the webserver to transfer over https if possible as well as http
 
 ## make sure to get the dependencies
-sudo apt update && sudo apt install libssl-dev
+sudo apt update && sudo apt install libssl-dev python3-flask
 
 ## and create the uploads folder
 mkdir uploads
