@@ -4,6 +4,11 @@
 ## 
 ## TODO: Upgrade the webserver to transfer over https if possible as well as http
 
+## make sure to get the dependencies
+sudo apt update && sudo apt install libssl-dev
+
+## and create the uploads folder
+mkdir uploads
 
 handle_ctrl_c(){
 # cleans up the connection when the server is Ctrl+C'd
